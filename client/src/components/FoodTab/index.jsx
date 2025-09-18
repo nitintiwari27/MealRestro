@@ -39,14 +39,14 @@ const MobileTabs = () => {
             <div
               className={
                 type === item.id
-                  ? "flex items-center text-center flex-col relative text-xl text-MealRestro-400"
+                  ? "flex items-center text-center flex-col relative text-xl text-black-400"
                   : "flex text-center flex-col items-center text-xl "
               }
             >
               <div
                 className={
                   type === item.id
-                    ? "w-full h-full border-t-2 border-MealRestro-400 flex flex-col items-center pt-3"
+                    ? "w-full h-full border-t-2 border-black-400 flex flex-col items-center pt-3"
                     : "flex flex-col items-center pt-3"
                 }
               >

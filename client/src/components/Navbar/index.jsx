@@ -13,14 +13,14 @@ const MobileNav = ({ user, isDropdownOpen, setIsDropdownOpen }) => {
         </span>
       </div>
       <div className="flex items-center gap-3 relative">
-        <button className="bg-MealRestro-400 text-black py-2 px-3 rounded-full">
+        <button className="bg-black-400 text-black py-2 px-3 rounded-full">
           Use App
         </button>
         {user?.fullName ? (
           <>
             <div
               onClick={() => setIsDropdownOpen((prev) => !prev)}
-              className="border border-gray-300 text-MealRestro-400 w-9 h-9 rounded-full"
+              className="border border-gray-300 text-black-400 w-9 h-9 rounded-full"
             >
               <img
                 src="https://cdn3.vectorstock.com/i/1000x1000/00/92/teen-boy-character-avatar-vector-11360092.jpg"
@@ -68,7 +68,7 @@ const LargeNav = ({ user, isDropdownOpen, setIsDropdownOpen }) => {
       </div>
       <div className="w-3/4 bg-white shadow-md p-3 flex items-center gap-3 border border-gray-200 rounded">
         <div className="flex items-center gap-2 border-r-2 border-gray-300 pr-2">
-          <span className="text-MealRestro-400">
+          <span className="text-black-400">
             <HiLocationMarker />
           </span>
           <input
@@ -93,7 +93,7 @@ const LargeNav = ({ user, isDropdownOpen, setIsDropdownOpen }) => {
           <>
             <div
               onClick={() => setIsDropdownOpen((prev) => !prev)}
-              className="border border-gray-300 text-MealRestro-400 w-9 h-9 rounded-full"
+              className="border border-gray-300 text-black-400 w-9 h-9 rounded-full"
             >
               <img
                 src="https://cdn3.vectorstock.com/i/1000x1000/00/92/teen-boy-character-avatar-vector-11360092.jpg"
