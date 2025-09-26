@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import ImageViewer from "react-simple-image-viewer";
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
 
 const MenuCollection = (props) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -7,15 +8,20 @@ const MenuCollection = (props) => {
   const closeViewer = () => setIsMenuOpen(false);
   const openViewer = () => setIsMenuOpen(true);
 
+  // Convert image array to lightbox format
+  const slides = props.images?.map(img => ({ src: img })) || [];
+
   return (
     <>
       {isMenuOpen && (
-        <ImageViewer
-          src={props.images}
-          currentIndex={currentImage}
-          disableScroll={false}
-          onClose={closeViewer}
-          className={"z-30"}
+        <Lightbox
+          open={isMenuOpen}
+          close={closeViewer}
+          slides={slides}
+          index={currentImage}
+          styles={{
+            container: { zIndex: 9999 }
+          }}
         />
       )}
       <div
